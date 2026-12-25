@@ -1,0 +1,223 @@
+.proof{
+    position: relative;
+    background-color: rgb(55, 145, 255);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: fit-content;
+    padding: clamp(20px, 6.5vw, 100px) 0;
+      .white__line-top{
+        top: -1px;
+      }
+}
+
+.proof__title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    left: 0;
+    right: 0;
+}
+
+.proof__wrap{
+    padding: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.proof__block{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.proof__description{
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto 0;
+  height: 100%;
+  max-width: fit-content;
+  width: 100%;
+  padding-top: 20px;
+}
+
+.ul__description{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 18px;
+}
+
+.li__description{
+  transition: var(--transition-speed);
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+// появление li__description, анимация
+.li__description--visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+// swiper
+.swiper {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+    max-width: 400px;
+    width: 100%;
+    border-radius: var(--border-radius);
+    box-sizing: content-box;
+    background-color: black;
+    box-shadow: 0 0 10px var(--black-color);
+    overflow: hidden;
+  }
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  cursor: pointer;
+  // наводя на свипер меняем фото и делаем появление информации о ребенке
+        &:hover{
+          img{
+            opacity: .4;
+            filter: blur(1px);
+          }
+        .swiper__info{
+          visibility: visible;
+          transform: translateY(0);
+          box-shadow: 10px 0 10px var(--white-color);
+        }
+      }
+}
+
+.swiper-slide {
+  img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    transition:  var(--transition-speed);
+
+  }
+}
+
+.swiper-navigation-icon{  
+  width: 18px !important;
+  height: 18px !important;
+}
+
+// кнопки, изменение при наведениее и общий стиль
+.swiper-button-next,
+.swiper-button-prev{
+  transition: 
+    box-shadow var(--transition-speed),
+    transform .1s;
+  color: rgb(255, 255, 255);
+  backdrop-filter: blur(20px);
+  border-radius: 50%;
+      &:hover{
+      box-shadow: 0 0 40px var(--white-color);
+      transform: scale(1.05);
+      }
+      &:active{
+        transform: scale(.9);
+      }
+  }
+
+  // убрали нижние точки для счета слайдеров
+
+// свипер текст
+.swiper__info{
+  position: absolute;
+  width: fit-content;
+  left: 0;
+  bottom: 0;
+  padding: 10px;
+  color: var(--font-color);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: var(--transition-speed);
+  backdrop-filter: blur(10px);
+}
+
+// общаяа настройка текста
+.swiper__title {
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.swiper__achieve {
+    font-size: 22px;
+    padding: 0 0 10px 30px;
+}
+
+.swiper__more-info {
+    padding-left: 30px;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+}
+
+// leafs
+.leafs{
+  position: absolute;
+}
+
+.leaf{
+  position: absolute;
+  max-width: 100px;
+  width: 100%;
+  pointer-events: none;
+
+  transform: translate(var(--move-x), var(--move-y));
+  z-index: 18;
+}
+
+.leaf4{
+  right: 0;
+  top: -20px;
+}
+
+.leaf2{
+  z-index: 0 !important;
+  left: 450px;
+  top: 50px;
+    transform: rotateY(180deg);
+}
+
+.leaf1{
+   bottom: -90px;
+   left: 0;
+}
+
+@media(max-width: 950px){
+  .feedback__wrap{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+@media(max-width: 560px){
+  .proof__block{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .swiper-slide{
+    img{
+      height: 100vh !important;
+    }
+  }
+  .leaf3{
+    display: none;
+  }
+}
+}

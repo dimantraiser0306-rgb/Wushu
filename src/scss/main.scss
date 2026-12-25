@@ -1,0 +1,136 @@
+@use './variables';
+@use './reset';
+@use './header';
+@use './main-top';
+@use './advantages';
+@use './proof';
+@use './feedback';
+@use './trainer';
+
+
+@use './footer';
+
+
+html, body{
+    font-family: var(--main-font, sans-serif);
+    overflow-x: hidden;
+    position: relative;
+    scroll-behavior: smooth !important;
+}
+
+body{
+    margin: 0 auto;
+}
+
+.container{
+    max-width: 1720px;
+    width: 100%;
+    padding: 0 10px;
+    height: 100%;
+}
+
+a{
+    display: inline-block;
+    font-size: clamp(18px, 2.2vw, 24px);
+    text-wrap: nowrap;
+}
+
+h1{
+    font-size: clamp(40px, 9.2vw, 81px);
+    font-weight: 900;
+}
+
+h2{
+    font-size: clamp(30px, 8vw, 64px);
+    font-weight: 400;
+}
+
+h3{
+    font-size: clamp(28px, 6.8vw, 46px);
+    font-weight: 400;
+    font-family:'Times New Roman', Times, serif;
+    border-bottom: 1px solid black;
+}
+
+h4{
+    font-size: clamp(30px, 5.6vw, 40px);
+    font-weight: 300;
+    //  filter: drop-shadow(2px 2px 2px black);
+
+}
+
+h5{
+    font-size: clamp(10px, 2vw, 26px);
+    font-weight: 400;
+}
+
+dl{
+    padding: 5px;
+
+}
+
+dt{
+    font-size: clamp(20px, 7vh, 40px);
+    font-weight: 500;
+}
+
+dd{
+    font-size: clamp(20px, 4vw, 26px);
+    font-weight: 400;
+}
+
+li{
+    font-size: clamp(16px, 2vw, 26px);
+
+}
+
+p{
+    font-size: clamp(20px, 2.6vw, 26px);
+    font-weight: 40px;
+}
+
+label{
+    font-size: clamp(12px, 2vw, 18px);
+}
+
+.white__line{
+    pointer-events: none;
+    background-image: url('/src/assets/signs/white-line.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: clamp(50px, 20vh, 200px);
+    width: 100%;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    z-index: 1;
+}
+
+.white__line-top{
+    pointer-events: none;
+    background-image: url('/src/assets/signs/white-line2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    height: clamp(100px, 20vw, 400px);
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    transform: rotateX(180deg) rotateY(180deg);
+}
+
+.pravicy__document{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.pravicy__document-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
