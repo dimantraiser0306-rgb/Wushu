@@ -105,6 +105,8 @@ label{
     bottom: -1px;
     left: 0;
     z-index: 1;
+    filter: drop-shadow(0 -9px 6px (rgb(90, 90, 90)));
+
 }
 
 .white__line-top{
@@ -120,6 +122,8 @@ label{
     left: 0;
     z-index: 1;
     transform: rotateX(180deg) rotateY(180deg);
+    filter: drop-shadow(0 -9px 6px (rgb(90, 90, 90)));
+
 }
 
 .pravicy__document{

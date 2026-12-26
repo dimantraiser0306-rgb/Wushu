@@ -9,40 +9,31 @@
 
 .header__wrap{
     margin: 0 auto;
-    padding: 60px 0;
+    padding: 30px 0;
     display: flex;
     justify-content: center;
         .logo{
             z-index: 3000;
-            max-width: 200px;
+            max-width: 100px;
             width: 100%;
-            border-bottom: 1px solid rgb(255, 255, 255);
-            // position: fixed;
-            left: 50%;
-            // transform: translateX(-50%);
+            // left: 50%;
             filter: drop-shadow(0 0 3px rgb(255, 255, 255));
-            svg{
-                width: 100%;
-                height: auto;
-                display: block;
-
-                }
         }
 }
 
 .header__block{
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    display: flex;   
     // justify-content: space-between;
-    align-items: center;
-    z-index: 200;
+    align-items:end;
+    gap: 4
+    0px;
 }
 
 .nav{
     font-family:'Courier New', Courier, monospace;
     display: flex;
     justify-self: flex-start;
-    gap: 10px;
+    gap: 20px;
     a{
         position: relative;
         &::before{
@@ -64,12 +55,11 @@
         }
 }
 
-
-
 .contact__me-right--block,
 .contact__me-left-block{
     display: flex;
     justify-self: end;
+    margin-left: auto;
     gap: 15px;
     align-items: center;
         img{
@@ -80,6 +70,13 @@
 
 .phone__number{
     white-space: nowrap;
+}
+
+@media(max-width: 1200px){
+    .header__block{
+        align-items: center;
+        gap: 20px;
+    }
 }
 
 .menu__btn{
@@ -135,17 +132,5 @@
         visibility: visible;
     z-index: 2000;
 
-    }
-}
-
-@media(max-width: 640px){
-    .title{
-        margin: 0 !important;
-            h1{
-                font-size: 20px !important;
-            }
-    }
-    .logo{
-        border-bottom: inherit !important;
     }
 }

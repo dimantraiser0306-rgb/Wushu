@@ -108,19 +108,6 @@ nav.forEach(function (item) {
     });
 });
 
-const title = document.querySelector(".title");
-const matchMedia = window.matchMedia("(max-width: 650px)");
-const oldParent = title.parentNode;
-function titleMove(el) {
-    if (el.matches) {
-        nav[0].prepend(title);
-    } else {
-        oldParent.prepend(title);
-    }
-}
-matchMedia.addEventListener("change", titleMove);
-titleMove(matchMedia);
-
 document.addEventListener("click", function (e) {
     const isMenuOpen = headerBlock.classList.contains("header__block-visible");
     const isClickInsideMenu = e.target.closest(".header__block");
@@ -130,4 +117,4 @@ document.addEventListener("click", function (e) {
     }
 });
 
-// плавный скрол назад при нажатии на logo
+// плавный скрол назад при нажатии на log
