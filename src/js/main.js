@@ -116,5 +116,3 @@ document.addEventListener("click", function (e) {
         headerBlock.classList.remove("header__block-visible");
     }
 });
-
-// плавный скрол назад при нажатии на log
